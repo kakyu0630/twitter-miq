@@ -84,5 +84,15 @@ gunicorn -b 127.0.0.1:5000 miq_app:app
 ```
 
 - 画像右下の透かしは、`miq_app.py` の `WATERMARK` で変更できます。
-- 
+
+ライセンス
+
+Apache License 2.0
+
+Copyright 2026 kakyu0630
+
+M PLUS Rounded 1c フォントはこのライセンスの対象外で、SIL Open Font License 1.1 に従います。
+
 - なお、このプロジェクトは今後更新されないので修正すべきとこなどありましたらフォークなどで対応お願いします。
+
+
